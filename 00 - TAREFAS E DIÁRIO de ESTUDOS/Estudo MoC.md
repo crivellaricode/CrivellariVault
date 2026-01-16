@@ -1,0 +1,178 @@
+
+- [ ] Gestão Financeira e Contábil
+	- [ ] Primeiro Período
+		- [ ] Raciocínio Lógico e Matemático
+			- [ ] UA1 - Conceitos matemáticos básicos
+				- [ ] Conjuntos numéricos e sistema de medidas
+				- [ ] Proporcionalidade - Regra de três simples, composta e porcentagem
+				- [ ] Equações e Inequações
+				- [ ] Funções
+				- [ ] Análise Combinatória
+			- [ ] UA2 - Proposição
+				- [ ] Princípios e representação das proposições
+				- [ ] Distinção entre proposição, sentença e expressão
+				- [ ] Classificação das proposições lógicas
+				- [ ] Conectivos lógicos
+				- [ ] Tabela-verdade
+			- [ ] UA3 - Lógica de argumentação 
+				- [ ] Lógica de Argumentação
+				- [ ] Classificação de argumentos
+				- [ ] Falácias lógicas
+				- [ ] Equivalências lógicas
+				- [ ] Quantificadores e Diagrama de Veen
+			- [ ] UA4 - Construção e avaliação de argumentos
+				- [ ] Construção e análise de diagramas de argumento
+				- [ ] Avaliação de argumentos informais
+				- [ ] Uso da Lógica em Contextos Quotidianos
+				- [ ] Lógica aplicada à estatística
+				- [ ] Lógica dedutiva na análise de investimentos financeiros
+- [ ] Nivelamento
+	- [ ] Nivelamento: Tecnologia da Informação
+		- [ ] Definição de Sistema Operacional, Utilização do Windows e do Linux
+		- [ ] Dicas e Gerenciamento de Arquivos e Pastas
+		- [ ] Painel de Controle e Configurações de Personalização
+		- [ ] Dispositivos Móveis e seu Poder Comunicação
+		- [ ] Dicas e Gerenciamento de Dispositivos Móveis
+		- [ ] Navegadores
+		- [ ] Buscas Eficientes no Google
+		- [ ] Práticas Seguras de Navegação
+		- [ ] Criar, Enviar e Responder E-mails
+		- [ ] Organizando a Caixa de Entrada, Configurações de Privacidade e Segurança do E-mail
+		- [ ] Senhas Fortes e Autenticação em Dois Fatores e Identificação de Golpes Digitais
+		- [ ] Ferramentas de Segurança, Backup e Recuperação de Dados
+		- [ ] LGPD e Aspectos Importantes Sobre Utilização e Coleta de Dados
+		- [ ] Aplicativos de Gerenciamento de Tempo
+		- [ ] Integração de Múltiplas Ferramentas para Fluxo de Trabalho Eficiente
+		- [ ] Word e Google Docs
+		- [ ] Powerpoint e Google Apresentações
+		- [ ] Google Forms
+		- [ ] Excel
+		- [ ] Google Planilhas
+	- [ ] Nivelamento: Inglês Instrumental
+		- [ ] Apresentação da Metodologia
+		- [ ] Cognatos Falsos X Verdadeiros – Verbo To Be
+		- [ ] Conceito de Verbos (Lista de Verbos)
+		- [ ] Conceito de Sentenças
+		- [ ] Técnica de Leitura (Simple Present)
+		- [ ] Simple Future x Simple Conditional
+		- [ ] Simple Past
+		- [ ] Verbos Auxiliares - Perguntas - Negativas
+		- [ ] Modal Verbs
+		- [ ] To Be + Usos do “Ing”
+		- [ ] Present Perfect (Continuous)
+		- [ ] Voz Passiva
+		- [ ] Desafio - Apresentação
+		- [ ] Desafio - Resolução
+	- [ ] Nivelamento: Produção de texto
+		- [ ] Contexto Comunicativo e Vícios de Linguagem
+		- [ ] Vícios de Linguagem
+		- [ ] Clareza na Produção de Texto
+		- [ ] Coerência Textual
+		- [ ] Coesão Textual
+		- [ ] O Parágrafo Padrão
+		- [ ] Planejamento da Produção de Texto
+		- [ ] Questões Linguísticas
+- [ ] Cursos Livres
+- [ ] Inteligência Artificial na Prática: Domine as Ferramentas e Saia na Frente
+	- [ ] O que é IA e como ela está transformando a sociedade?
+	- [ ] IA nas empresas e na vida cotidiana
+		- [ ] IA nas empresas e na vida cotidiana
+		- [ ] IA nas empresas e na vida cotidiana II
+		- [ ] IA nas empresas e na vida cotidiana III
+	- [ ] Como a IA transforma a carreira profissional
+		- [ ] Como a IA transforma a carreira profissional
+		- [ ] Como a IA transforma a carreira profissional II
+		- [ ] Como a IA transforma a carreira profissional III
+	- [ ] Machine Learning: Como os sistemas aprendem com dado
+		- [ ] Machine Learning: Como os sistemas aprendem com dado
+		- [ ] Machine Learning: Como os sistemas aprendem com dado II
+		- [ ] Machine Learning: Como os sistemas aprendem com dado III
+	- [ ] Redes Neurais e o Cérebro Humano
+		- [ ] Redes Neurais e o Cérebro Humano
+		- [ ] Redes Neurais e o Cérebro Humano II
+		- [ ] Redes Neurais e o Cérebro Humano III
+	- [ ] Visão Computacional e Processamento de Linguagem Natural (PLN)
+		- [ ] Visão Computacional e Processamento de Linguagem Natural (PLN)
+		- [ ] Visão Computacional e Processamento de Linguagem Natural (PLN) II
+		- [ ] Visão Computacional e Processamento de Linguagem Natural (PLN) III
+	- [ ] Perfil do profissional de IA
+		- [ ] Perfil do profissional de IA
+		- [ ] Perfil do profissional de IA II
+		- [ ] Perfil do profissional de IA III
+	- [ ] Projetos Práticos e Cases Reais de IA
+		- [ ] Projetos Práticos e Cases Reais de IA
+		- [ ] Projetos Práticos e Cases Reais de IA II
+		- [ ] Projetos Práticos e Cases Reais de IA III
+	- [ ] Preparando-se para uma Graduação com ferramentas de IA
+		- [ ] Preparando-se para uma Graduação com ferramentas de IA
+		- [ ] Preparando-se para uma Graduação com ferramentas de IA II
+		- [ ] Preparando-se para uma Graduação com ferramentas de IA III
+	- [ ] Perspectivas Futuras da Inteligência Artificial
+		- [ ] Perspectivas Futuras da Inteligência Artificial
+		- [ ] Perspectivas Futuras da Inteligência Artificial II
+		- [ ] Perspectivas Futuras da Inteligência Artificial III
+- [ ] Análise de Dados e Inteligência de Negócios
+	- [ ] População, amostra e variáveis
+		- [ ] População, amostra e variáveis
+		- [ ] População, amostra e variáveis II
+		- [ ] População, amostra e variáveis III
+	- [ ] Coleta de dados
+		- [ ] Coleta de dados
+		- [ ] Coleta de dados II
+		- [ ] Coleta de dados III
+	- [ ] Análise exploratória
+		- [ ] Análise exploratória
+		- [ ] Análise exploratória II
+		- [ ] Análise exploratória III
+	- [ ] Análise inferencial
+		- [ ] Análise inferencial 
+		- [ ] Análise inferencial II
+		- [ ] Análise inferencial III
+	- [ ] Elaboração e descrição dos resultados
+		- [ ] Elaboração e descrição dos resultados
+		- [ ] Elaboração e descrição dos resultados II
+		- [ ] Elaboração e descrição dos resultados III
+	- [ ] Apresentação do Software R Studio
+		- [ ] Apresentação do Software R Studio
+		- [ ] Apresentação do Software R Studio II
+		- [ ] Apresentação do Software R Studio III
+	- [ ] Iniciando o R Studio
+		- [ ] Iniciando o R Studio
+		- [ ] Iniciando o R Studio II
+		- [ ] Iniciando o R Studio III
+	- [ ] Objetos e estatística descritiva no R Studio
+		- [ ] Interfaces do R e Estatística Descritiva no RStudio
+		- [ ] Interfaces do R e Estatística Descritiva no RStudio II
+		- [ ] Interfaces do R e Estatística Descritiva no RStudio III
+	- [ ] Gráficos e análise descritiva no R Studio
+		- [ ] Gráficos e análise descritiva no R Studio
+		- [ ] Gráficos e análise descritiva no R Studio II
+		- [ ] Gráficos e análise descritiva no R Studio III
+	- [ ] Inferência no R Studio
+		- [ ] Inferência no R Studio
+		- [ ] Inferência no R Studio II
+		- [ ] Inferência no R Studio III
+- [ ] Liderança
+	- [ ] Por que estudar liderança?
+	- [ ] Teorias Clássicas e a Liderança no Século XX
+	- [ ] Teoria Comportamental sobre Liderança
+	- [ ] Teoria Contingencial
+	- [ ] Liderança Carismática e Transformacional
+	- [ ] Autoconhecimento e Inteligência Emocional
+	- [ ] Comunicação: conectando líderes e liderados
+	- [ ] Plano de Desenvolvimento Individual e a Importância para o Líder
+	- [ ] Práticas de Liderança sob a perspectiva da Cultura Organizacional
+	- [ ] Meritocracia
+	- [ ] Case Gran Ciclo de Pessoas
+	- [ ] Motivação na Liderança
+	- [ ] Inovação e Liderança em Tempos Dinâmicos
+	- [ ] Liderança e Inteligência Artificial
+	- [ ] Liderança Inclusiva
+	- [ ] Estudo de Caso – Mentalidade de "1º Dia"
+	- [ ] Sabedoria Oriental na Liderança
+	- [ ] As 21 Leis Irrefutáveis da Liderança por John Maxwell
+	- [ ] asterClass de Lideranças com Gabriel Granjeiro e Diego Ribas - Parte 1: Liderança que transforma: O poder de inspirar pelo exemplo
+	- [ ] MasterClass de Lideranças com Gabriel Granjeiro e Diego Ribas - Parte 2: Da Confrontação à Construção: A Liderança que Forma Times Vencedores
+	- [ ] 
+
+

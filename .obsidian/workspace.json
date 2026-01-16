@@ -1,0 +1,252 @@
+{
+  "main": {
+    "id": "177166ba86d8a0be",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b1a49367ecc0659",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9f8f917d4b3606de",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/Raciocínio Lógico e Matemático MoC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Raciocínio Lógico e Matemático MoC"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7c73334308fc1ab9",
+    "type": "split",
+    "children": [
+      {
+        "id": "40168643520ee230",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e0fec13ac345427c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "4489401523a7fdce",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8e2134703cf4fd10",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 620.5
+  },
+  "right": {
+    "id": "44a41b4960432766",
+    "type": "split",
+    "children": [
+      {
+        "id": "c69d798f1f8dfae0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8b6de351df2a8b0f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/Raciocínio Lógico e Matemático MoC.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Raciocínio Lógico e Matemático MoC"
+            }
+          },
+          {
+            "id": "61ae6ef4fb9119a9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/06 - CTS 1 - Saúde Mental e Comportamento/CTS1_UA1 - Saúde Mental/CTS1_UA1_A5 - Gestão e Saúde Mental - Desafios e Proposições - Perspectivas de Gestão.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from CTS1_UA1_A5 - Gestão e Saúde Mental - Desafios e Proposições - Perspectivas de Gestão"
+            }
+          },
+          {
+            "id": "9ea5ad2a47a772be",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0a88e04fe037a4c7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/Raciocínio Lógico e Matemático MoC.md",
+                "followCursor": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Raciocínio Lógico e Matemático MoC"
+            }
+          },
+          {
+            "id": "8eed03861ea473f4",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "git-view"
+            }
+          }
+        ],
+        "currentTab": 4
+      },
+      {
+        "id": "e3eb4c03281604d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f1046f19387cb32b",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "daily-notes:Abrir a nota de hoje": false,
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "zk-prefixer:Criar nova nota única": false,
+      "bases:Criar nova base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false,
+      "markdown-importer:Abrir importador Markdown": false
+    }
+  },
+  "active": "9f8f917d4b3606de",
+  "lastOpenFiles": [
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/RLM_UA1_A5 - Análise Combinatória III.md",
+    "Midia/Gran-Faculdade-Gestão-Financeira/Período II/ Raciocínio Lógico e Matemático/RLM_UA1/RLM_UA1_A5 - Video - Análise Combinatória III.srt",
+    "Midia/Gran-Faculdade-Gestão-Financeira/Período II/ Raciocínio Lógico e Matemático/RLM_UA1/RLM_UA1_A5 - Video - Análise Combinatória III.mp4",
+    "Midia/Gran-Faculdade-Gestão-Financeira/Período II/ Raciocínio Lógico e Matemático/RLM_UA1/RLM_UA1_A5 - Slide - Análise Combinatória III.pdf",
+    "Midia/Gran-Faculdade-Gestão-Financeira/Período II/ Raciocínio Lógico e Matemático/RLM_UA1/RLM_UA1_A5 - Audio - Análise Combinatória III.mp4",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/Raciocínio Lógico e Matemático MoC.md",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/RLM_UA1_A5 - Análise Combinatória II.md",
+    "Midia/Gran-Faculdade-Gestão-Financeira/Período II/ Raciocínio Lógico e Matemático/RLM_UA1/RLM_UA1_A5 - Video - Análise Combinatória II.srt",
+    "Midia/Gran-Faculdade-Gestão-Financeira/Período II/ Raciocínio Lógico e Matemático/RLM_UA1/RLM_UA1_A5 - Video - Análise Combinatória II.mp4",
+    "Midia/Gran-Faculdade-Gestão-Financeira/Período II/ Raciocínio Lógico e Matemático/RLM_UA1/RLM_UA1_A5 - Audio - Análise Combinatória II.mp4",
+    "Midia/Gran-Faculdade-Gestão-Financeira/Período II/ Raciocínio Lógico e Matemático/RLM_UA1/RLM_UA1_A5 - Slide - Análise Combinatória II.pdf",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/RLM_UA1_A5 - Análise Combinatória.md",
+    "Midia/Gran-Faculdade-Gestão-Financeira/Período II/ Raciocínio Lógico e Matemático/RLM_UA1/RLM_UA1_A5 - Video - Análise Combinatória.srt",
+    "Midia/Gran-Faculdade-Gestão-Financeira/Período II/ Raciocínio Lógico e Matemático/RLM_UA1/RLM_UA1_A5 - Video - Análise Combinatória.mp4",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/RLM_UA1_A4 - Função III.md",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/RLM_UA1_A3 - Equações e Inequações III.md",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/RLM_UA1_A4 - Função II.md",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/RLM_UA1 - Conceitos matemáticos básicos/RLM_UA1_A3 - Equações e Inequações II.md",
+    "00 - TAREFAS E DIÁRIO de ESTUDOS/Baixar video Barsi.md",
+    "00 - TAREFAS E DIÁRIO de ESTUDOS/2026-01-15.md",
+    "00 - TAREFAS E DIÁRIO de ESTUDOS/Resumo.md",
+    "00 - TAREFAS E DIÁRIO de ESTUDOS/What's new in v1.9.14.md",
+    "MODELOS/modelo-nota-diária.md",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/RLM_UA1_A4 - Função.md",
+    "00 - TAREFAS E DIÁRIO de ESTUDOS/2026-01-12.md",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/RLM_UA1 - Conceitos matemáticos básicos/RLM_UA1_A3 - Equações e Inequações.md",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/04 - Raciocínio Lógico e Matemático/RLM_UA3 - Lógica de Argumentação/RLM_UA3_A1 - Lógica de Argumentação.md",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Período II/Segundo Período MoC.md",
+    "05 - Projetos/01 - Gran Faculdade/01 - Gestão Financeira/Gestão Financeira MoC.md",
+    "05 - Projetos/Projetos MoC.md",
+    "05 - Projetos/04 - SENAC EAD/Técnico Transações Imobiliárias/TTI-Experimentação/RS-20261-TTI-EXPERIMENTAÇÃO - Técnico Transações Imobiliárias.md",
+    "05 - Projetos/04 - SENAC EAD/Técnico Transações Imobiliárias/TTI-Experimentação/TTI-Experimentação MoC.md",
+    "05 - Projetos/04 - SENAC EAD/Técnico Transações Imobiliárias/TTI - Técnico Transações Imobiliárias MoC.md",
+    "05 - Projetos/04 - SENAC EAD/Técnico Transações Imobiliárias/TTI-Experimentação/RS-20261-TTI-EXPERIMENTAÇÃO - Técnico Transações Imobiliárias  -  Guia do Estudante.md",
+    "05 - Projetos/04 - SENAC EAD/Técnico Transações Imobiliárias/TTI-Experimentação/RS-20261-TTI-EXPERIMENTAÇÃO - Técnico Transações Imobiliárias II.md",
+    "Midia/TTI/TTI-Experimentação/fig1.png",
+    "Midia/TTI/TTI-Experimentação/RS-20261-TTI-EXPERIMENTAÇÃO - Técnico Transações Imobiliárias IV-01.png",
+    "Midia/TTI/TTI-Experimentação/Experimentação do curso Técnico em Transações Imobiliárias_arquivos/wave.png",
+    "Midia/TTI/TTI-Experimentação/Experimentação do curso Técnico em Transações Imobiliárias_arquivos/wave-top.png",
+    "Midia/TTI/TTI-Experimentação/Experimentação do curso Técnico em Transações Imobiliárias_arquivos/transicao_branca.png",
+    "Midia/TTI/TTI-Experimentação/Experimentação do curso Técnico em Transações Imobiliárias_arquivos/piramide.jpg",
+    "Midia/TTI/TTI-Experimentação/Experimentação do curso Técnico em Transações Imobiliárias_arquivos/menu.png",
+    "Midia/TTI/TTI-Experimentação/Experimentação do curso Técnico em Transações Imobiliárias_arquivos/logo-senac.png",
+    "Midia/TTI/TTI-Experimentação/Experimentação do curso Técnico em Transações Imobiliárias_arquivos/img07.jpg",
+    "Midia/TTI/TTI-Experimentação/Experimentação do curso Técnico em Transações Imobiliárias_arquivos/img06.jpg",
+    "Untitled.canvas"
+  ]
+}

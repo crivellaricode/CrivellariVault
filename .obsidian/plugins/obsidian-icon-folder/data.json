@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiBackpack",
+      "LiBadgeDollarSign",
+      "LiBadge",
+      "LiAtom",
+      "LiAmbulance"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "01 - Índice": "LiArchive",
+  "03 - Referências": "LiArchive",
+  "04 - Permanentes": "LiAnchor",
+  "00 - TAREFAS E DIÁRIO de ESTUDOS": "LiBadgeCheck",
+  "05 - Projetos": "LiAxe",
+  "05 - Projetos/01 - Gran Faculdade": "LiAward",
+  "05 - Projetos/03 - Português": "LiArmchair",
+  "05 - Projetos/03 - Nivelamento": "LiAmbulance",
+  "05 - Projetos/05 - Lógica": "LiAtom",
+  "05 - Projetos/04 - Cursos Livres": "LiBadge",
+  "05 - Projetos/02 - Matemática Básica": "LiAreaChart",
+  "05 - Projetos/03 - AGF Barsi": "LiBadgeDollarSign",
+  "05 - Projetos/04 - SENAC EAD": "LiBackpack"
+}

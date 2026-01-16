@@ -1,0 +1,12 @@
+{
+  "serverUrl": "https://api.languagetoolplus.com",
+  "urlMode": "premium",
+  "glassBg": true,
+  "shouldAutoCheck": true,
+  "autoCheckDelay": 3000,
+  "pickyMode": false,
+  "username": "crivellaricode@gmail.com",
+  "apikey": "pit-2o4RcMQYqF3e",
+  "motherTongue": "pt-BR",
+  "staticLanguage": "pt-BR"
+}
